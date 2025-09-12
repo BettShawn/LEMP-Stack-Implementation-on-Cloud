@@ -155,15 +155,15 @@ sudo mysql_secure_installation
 ```
 - This will ask if you want to configure the `VALIDATE PASSWORD PLUGIN`, type y. If you answer y, you'll be asked to select a level of password validation :
 ---
-![mysql](./images/3b.png)
----
-![mysql-validate-password](./images/4.png)
+![mysql](./images/image22.png)
 ---
 Test if you're able to log in by typing:
 ```bash
 sudo mysql -p
 ```
 NB: -p flag will prompt you for the password used after changing the root user password.
+![mysql-validate-password](./images/image6.png)
+---
 To exit the MySQL console, type:
 ```bash
 exit
@@ -183,7 +183,7 @@ Check PHP version:
 ```bash
 php -v
 ```
-![mysql](./images/4b.png)
+![mysql](./images/image28.png)
 ---
 
 ### Step 7: Configuring Nginx to Use PHP Processor
@@ -225,6 +225,8 @@ server {
 
 }
 ```
+![mysql](./images/image25.png)
+---
 To save and close the file completely:
 - Hit the `ctrl + o` and Enter. That will save the file
 - Type `ctrl + x` to close the file
@@ -246,7 +248,7 @@ sudo nginx -t
 ```
 - It should look like this if everything is OK, if any errors check the config again:
 ---
-![nginx-test](./images/2e.png)
+![nginx-test](./images/image27.png)
 ---
 Disable default Nginx host that is currently configured to listen on port 80:
 ```bash
@@ -269,8 +271,9 @@ sudo bash -c 'echo "Hello LEMP from hostname <b>$(TOKEN=$(curl -X PUT "http://16
 "http://169.254.169.254/latest/api/token" -H "X-aws-ec2-metadata-token-ttl-seconds: 21600") && \
 curl -H "X-aws-ec2-metadata-token: $TOKEN" -s http://169.254.169.254/latest/meta-data/public-ipv4)</b>" \
 > /var/www/projectLEMP/index.html'
-
 ```
+![echo-cmd](./images/image16.png)
+---
 Visit:
 ```
 http://<EC2_PUBLIC_IP>:80
@@ -280,7 +283,7 @@ http://<EC2_PUBLIC_IP>:80
 ---
 - You will see this:
 ---
-![echo-cmd](./images/4.png)
+![echo-cmd](./images/image4.png)
 ---
 
 ### Step 9: Testing PHP with Nginx
@@ -303,7 +306,7 @@ You can access this page by visiting the ip address in your config file:
 http://`server_domain_or_IP`/info.php
 ```
 - You should see this:
-![mysql](./images/3.png)
+![mysql](./images/image13.png)
 ---
 NB: After checking the info, it is best to remove the file as it contains sensitive information about your PHP environment and your Ubuntu server.  You use `rm` to remove that file. You can always get that file if you need it.
 ```bash
@@ -347,7 +350,7 @@ SHOW DATABASES;
 ```
 - This is the output:
 ---
-![mysql](./images/1a.png)
+![mysql](./images/image3.png)
 ---
 
 ### Step 11: Create Test Table
@@ -414,7 +417,7 @@ http://<Public_domain_or_IP>/todo_list.php
 ```
 - You should see a page like this:
 ---
-![todo-list](./images/1d.png)
+![todo-list](./images/image26.png)
 ---
 
 ## Cleanup
