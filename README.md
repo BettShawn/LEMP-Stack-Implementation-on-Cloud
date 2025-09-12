@@ -374,7 +374,7 @@ SELECT * FROM student.todo_list;
 ```
 - You should see something like this :
 ---
-![db-table](./images/1c.png)
+![db-table](./images/image18.png)
 ---
 - Confirm and exit
 ```sql
