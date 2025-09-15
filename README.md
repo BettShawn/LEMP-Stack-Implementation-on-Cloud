@@ -5,11 +5,10 @@
 ---
 ## Overview
 The **LEMP stack** is a web service solution stack consisting of:
-- **L**inux – Operating system
-- **E(N)**ginx – Web server
-- **M**ySQL/MariaDB – Database
-- **P**HP – Scripting language
-
+- **L**inux – Operating system (Ubuntu)
+- **E**ngineX (**nginx**) – Web server
+- **M**ySQL/MariaDB – Database Management System
+- **P**HP – Server-side Scripting language
 
 We will deploy the LEMP stack on an Amazon EC2 instance running Ubuntu.
 
